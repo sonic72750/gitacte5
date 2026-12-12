@@ -22,7 +22,7 @@ jobs:
     - name: Set up Python #安装python
       uses: actions/setup-python@v5
       with:
-        python-version: 3.9
+        python-version: '3.12'
     - name: Update randapi #更新api排序
       run: | 
         python updaterand.py
